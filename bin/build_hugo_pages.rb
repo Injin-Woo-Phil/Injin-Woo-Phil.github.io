@@ -112,5 +112,13 @@ end
   end
   roundtable = ko ? '블랙토크: 과연 가능할까? 블랙토커가 말하는 국악 팬덤' : 'Black Talk: Is It Possible? Blacktalkers on Gugak Fandom'
   blog << "- #{link(roundtable, "/#{ko ? 'ko/' : ''}blog/2026-04-black26/")} — 공진단 블랙, vol.26, 2026-04\n"
+  video_title = ko ? '『데스노트』로 철학하기' : 'Doing Philosophy with *Death Note*'
+  video_details = ko ? '에포케책방 유튜브, 2026년 11월 29일.' : '*B-List Philosophy Society*, Ep. 3 (에포케책방, November 29, 2026).'
+  video_description = ko ? '렘, 미사, 라이토의 관계를 통해 사랑의 철학을 이야기합니다.' : 'I discuss the philosophy of love through the relationships between Rem, Misa, and Light.'
+  video_url = 'https://www.youtube.com/watch?v=RwvOfew_vx4'
+  full_episode = link(ko ? '전체 영상 보기' : 'Watch the full episode', video_url)
+  segment = link(ko ? '내 발제 보기 (14:53)' : 'Jump to my segment (14:53)', "#{video_url}&t=893s")
+  blog << "\n## #{ko ? '미디어 출연' : 'Media Appearance'}\n\n"
+  blog << "**#{video_title}** — #{video_details}\n\n#{video_description}\n\n#{full_episode} · #{segment}\n"
   page(root, 'blog', lang, ko ? '기타 글' : 'Other Writing', blog)
 end
