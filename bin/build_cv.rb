@@ -60,23 +60,28 @@ def build(lang)
 
   # education
   out << sec(s[:education])
+  th = d['thesis']
   d['education'].each_with_index do |ed, i|
     out << GAP if i > 0
     out << head(e(ed['degree'], lang), esc(ed['year']))
     out << line(e(ed['school'], lang), e(ed['location'], lang))
+    if ed['advisors']
+      advisors = ed['advisors'].map { |a| wl(e(a['name'], lang), a['url']) }.join(', ')
+      out << sub("#{lang == 'ko' ? '지도교수' : 'Advisors'}: #{advisors}")
+    end
+    if ed['thesis']
+      advisor = wl(e(th['advisor']['name'], lang), th['advisor']['url'])
+      committee = th['committee'].map { |c| wl(e(c['name'], lang), c['url']) }.join(', ')
+      out << sub("#{lang == 'ko' ? '지도교수' : 'Advisor'}: #{advisor}")
+      out << sub("#{lang == 'ko' ? '심사위원' : 'Thesis Committee'}: #{committee}")
+    end
   end
 
   # thesis
-  th = d['thesis']
   out << sec(s[:thesis])
   th_head   = lang == 'ko' ? '석사학위논문' : 'M.A. Thesis'
-  advisor   = lang == 'ko' ? '지도교수' : 'Advisor'
-  committee = lang == 'ko' ? '심사위원' : 'Committee'
-  adv = wl(e(th['advisor']['name'], lang), th['advisor']['url'])
-  comm = th['committee'].map { |c| wl(e(c['name'], lang), c['url']) }.join(', ')
   out << head(th_head, esc(th['date']))
   out << line(e(th['title'], lang), '')
-  out << sub("#{advisor}: #{adv} \\quad #{committee}: #{comm}", '')
 
   # publications
   out << sec(s[:publications])
@@ -92,6 +97,7 @@ def build(lang)
   out << sec(s[:presentations])
   d['presentations'].each_with_index do |t, i|
     out << GAP if i > 0
+    out << "\\Needspace{3\\baselineskip}\n"
     out << head(e(t['title'], lang), '')
     t['venues'].each do |v|
       place = wl(e(v['place'], lang), v['url'])

@@ -18,4 +18,4 @@ url: /ko/research/
 
 - 석사학위논문 (2026.06): 사회적 집단의 이름과 공점의 문제
   - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/)
-  - 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA&jojikCode1=3162&categoryId=U), [이정규](https://jeonggyulee.weebly.com)
+  - 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [이정규](https://sites.google.com/view/jeonggyu-lee)

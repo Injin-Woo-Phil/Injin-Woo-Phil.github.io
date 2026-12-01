@@ -19,4 +19,4 @@ url: /research/
 
 - M.A. thesis (2026.06): Coincidence and the Reference of Social Group Terms
   - Advisor: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/)
-  - Committee: [Byeongdeok Lee](https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA&jojikCode1=3162&categoryId=U), [Jeonggyu Lee](https://jeonggyulee.weebly.com)
+  - Committee: [Byeongdeok Lee](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [Jeonggyu Lee](https://sites.google.com/view/jeonggyu-lee)

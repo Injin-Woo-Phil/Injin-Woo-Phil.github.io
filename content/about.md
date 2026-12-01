@@ -18,7 +18,10 @@ Social Ontology, Social Philosophy of Language, Scientific Understanding, Pyrrho
 ## Education
 
 - Ph.D. student in Philosophy, Sungkyunkwan University, 2026 –
+  - Advisors: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/), [Nikolaj Jang Lee Linding Pedersen](https://nikolajpedersen.com/)
 - M.A. in Philosophy, Sungkyunkwan University, 2026
+  - Advisor: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/)
+  - Thesis Committee: [Byeongdeok Lee](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [Jeonggyu Lee](https://sites.google.com/view/jeonggyu-lee)
 - B.A. in Philosophy, Sungkyunkwan University, 2024
 - B.A. in Korean Literature in Classical Chinese, Sungkyunkwan University, 2024
 

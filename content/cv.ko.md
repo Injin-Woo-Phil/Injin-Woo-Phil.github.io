@@ -5,7 +5,7 @@ url: /ko/cv/
 
 [PDF 다운로드](/assets/cv-ko.pdf)
 
-*최종 수정: 2026년 10월*
+*최종 수정: 2026년 12월*
 
 ## 연구 분야
 
@@ -15,13 +15,16 @@ url: /ko/cv/
 ## 학력
 
 - 철학 박사과정, 성균관대학교, 2026 –
+  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/), [니콜라이 장 리 린딩피더슨](https://nikolajpedersen.com/)
 - 철학 석사, 성균관대학교, 2026
+  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/)
+  - 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [이정규](https://sites.google.com/view/jeonggyu-lee)
 - 철학 학사, 성균관대학교, 2024
 - 한문학 학사, 성균관대학교, 2024
 
 ## 학위논문
 
-- 석사학위논문 (2026.06): 사회적 집단의 이름과 공점의 문제. 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/). 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA&jojikCode1=3162&categoryId=U), [이정규](https://jeonggyulee.weebly.com).
+- 석사학위논문 (2026.06): 사회적 집단의 이름과 공점의 문제.
 
 ## 논문
 
@@ -31,7 +34,7 @@ url: /ko/cv/
 
 - *All you zombies: Knowing Other Minds in an Age of Generative AI* — 북경대학교, 중국, 2026년 12월.
 - *Simonelli on Assertibility of pure LLMs* — [제2회 성균관대-나고야대 철학 교류회, 나고야대학교](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-2-0-between-sungkyunkwan-and-nagoya-university?authuser=0), 일본, 2026년 10월 25일; Writing Sample Workshop, 연세대학교, 대한민국, 2026년 8월; [2026년 과학철학회 정기 학술대회, 국립과천과학관](https://philsci.or.kr/2026conference/), 대한민국, 2026년 7월; 수선철학회 Reboot, 성균관대학교, 대한민국, 2026년 7월.
-- *When the State Matches: State-Run Dating Apps and Infrastructural Violence* — [2027 미국철학회 동부분과 연례회의, Papers in Progress 워크숍 세션](https://www.apaonline.org/mpage/2027eastern), Boston, MA, 2027년 1월; [글로벌 모빌리티인문학 컨퍼런스, 건국대학교](https://www.mobilityhumanities.net), 대한민국, 2026년 10월.
+- *When the State Matches: State-Run Dating Apps and Infrastructural Violence* — [글로벌 모빌리티인문학 컨퍼런스, 건국대학교](https://www.mobilityhumanities.net), 대한민국, 2026년 10월.
 - *환원적 물질주의 하에서 사회적 집단의 지시체에 관하여* — “철학과인문교육” 연구소 제25회 논문발표회, 성균관대학교, 대한민국, 2026년 8월; [성균관대-나고야대 철학교류회, 나고야대학교](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-between-sungkyunkwan-and-nagoya-university?authuser=0), 일본, 2025년 11월.
 - *Augmented Intellect: AI as Extended Cognition in Scientific Understanding* — [2025 글로벌 모빌리티인문학 컨퍼런스, 건국대학교](https://www.mobilityhumanities.net/conference-programme), 대한민국, 2025년 12월; [2025 서울 머신러닝철학 워크숍, 서울대학교](https://25swpml.wordpress.com), 대한민국, 2025년 2월.
 - *Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK view of Scientific Understanding* — [2025 한국과학철학회 정기학술대회, 서울대학교](https://philsci.or.kr/2025년-정기학술대회-발표자-모집/), 대한민국, 2025년 7월; [APPSA-LMPST 대만 2025, 국립양명교통대학교](https://appsa2025taiwan.mystrikingly.com), 대만, 2025년 6월.

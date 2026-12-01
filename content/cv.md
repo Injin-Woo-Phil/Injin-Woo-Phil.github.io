@@ -5,7 +5,7 @@ url: /cv/
 
 [Download PDF](/assets/cv.pdf)
 
-*Last updated: Oct 2026*
+*Last updated: Dec 2026*
 
 ## Areas
 
@@ -15,13 +15,16 @@ url: /cv/
 ## Education
 
 - Ph.D. student in Philosophy, Sungkyunkwan University, Seoul, South Korea, 2026 –
+  - Advisors: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/), [Nikolaj Jang Lee Linding Pedersen](https://nikolajpedersen.com/)
 - M.A. in Philosophy, Sungkyunkwan University, Seoul, South Korea, 2026
+  - Advisor: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/)
+  - Thesis Committee: [Byeongdeok Lee](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [Jeonggyu Lee](https://sites.google.com/view/jeonggyu-lee)
 - B.A. in Philosophy, Sungkyunkwan University, Seoul, South Korea, 2024
 - B.A. in Korean Literature in Classical Chinese, Sungkyunkwan University, Seoul, South Korea, 2024
 
 ## Thesis
 
-- M.A. thesis (2026.06): Coincidence and the Reference of Social Group Terms. Advisor: [Seongsoo Park](https://sites.google.com/site/seongsooparkphilosophy/). Committee: [Byeongdeok Lee](https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA&jojikCode1=3162&categoryId=U), [Jeonggyu Lee](https://jeonggyulee.weebly.com).
+- M.A. thesis (2026.06): Coincidence and the Reference of Social Group Terms.
 
 ## Publications
 
@@ -31,7 +34,7 @@ url: /cv/
 
 - *All you zombies: Knowing Other Minds in an Age of Generative AI* — Peking University, China, Dec 2026.
 - *Simonelli on Assertibility of pure LLMs* — [2nd Philosophical Interchange between Sungkyunkwan and Nagoya University, Nagoya University](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-2-0-between-sungkyunkwan-and-nagoya-university?authuser=0), Japan, 25 Oct 2026; Writing Sample Workshop, Yonsei University, South Korea, Aug 2026; [2026 KSPS Annual Conference, Gwacheon National Science Museum](https://philsci.or.kr/2026conference/), South Korea, July 2026; Suseon Philosophy Society Reboot, Sungkyunkwan University, South Korea, July 2026.
-- *When the State Matches: State-Run Dating Apps and Infrastructural Violence* — [2027 APA Eastern Division Meeting, Papers in Progress Workshop Sessions](https://www.apaonline.org/mpage/2027eastern), Boston, MA, Jan 2027; [Global Mobility Humanities Conference, Konkuk University](https://www.mobilityhumanities.net), South Korea, Oct 2026.
+- *When the State Matches: State-Run Dating Apps and Infrastructural Violence* — [Global Mobility Humanities Conference, Konkuk University](https://www.mobilityhumanities.net), South Korea, Oct 2026.
 - *On the Reference of Social Groups under Reductive Materialism* — 25th Colloquium of the Institute for Philosophy and Liberal Arts Education, Sungkyunkwan University, South Korea, Aug 2026; [Philosophical Interchange between Sungkyunkwan and Nagoya University, Nagoya University](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-between-sungkyunkwan-and-nagoya-university?authuser=0), Japan, Nov 2025.
 - *Augmented Intellect: AI as Extended Cognition in Scientific Understanding* — [2025 Global Mobility Humanities Conference, Konkuk University](https://www.mobilityhumanities.net/conference-programme), South Korea, Dec 2025; [2025 Seoul Workshop in Philosophy of Machine Learning, Seoul National University](https://25swpml.wordpress.com), South Korea, Feb 2025.
 - *Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK View of Scientific Understanding* — [KSPS 2025 Annual Conference, Seoul National University](https://philsci.or.kr/2025년-정기학술대회-발표자-모집/), South Korea, July 2025; [APPSA-LMPST Taiwan 2025, National Yang Ming Chiao Tung University](https://appsa2025taiwan.mystrikingly.com), Taiwan, June 2025.

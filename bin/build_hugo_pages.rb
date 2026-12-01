@@ -68,9 +68,17 @@ end
   cv['education'].each do |e|
     location = ko ? '' : ", #{t.call(e['location'])}"
     resume << "- #{t.call(e['degree'])}, #{t.call(e['school'])}#{location}, #{e['year']}\n"
+    if e['advisors']
+      advisors = e['advisors'].map { |a| link(t.call(a['name']), a['url']) }.join(', ')
+      resume << "  - #{ko ? '지도교수' : 'Advisors'}: #{advisors}\n"
+    end
+    if e['thesis']
+      resume << "  - #{ko ? '지도교수' : 'Advisor'}: #{link(t.call(thesis['advisor']['name']), thesis['advisor']['url'])}\n"
+      resume << "  - #{ko ? '심사위원' : 'Thesis Committee'}: #{thesis['committee'].map { |c| link(t.call(c['name']), c['url']) }.join(', ')}\n"
+    end
   end
   resume << "\n## #{ko ? '학위논문' : 'Thesis'}\n\n"
-  resume << "- #{ko ? '석사학위논문' : 'M.A. thesis'} (#{thesis['date']}): #{t.call(thesis['title'])}. #{ko ? '지도교수' : 'Advisor'}: #{link(t.call(thesis['advisor']['name']), thesis['advisor']['url'])}. #{ko ? '심사위원' : 'Committee'}: #{thesis['committee'].map { |c| link(t.call(c['name']), c['url']) }.join(', ')}.\n"
+  resume << "- #{ko ? '석사학위논문' : 'M.A. thesis'} (#{thesis['date']}): #{t.call(thesis['title'])}.\n"
   resume << "\n## #{ko ? '논문' : 'Publications'}\n\n"
   cv['publications'].each do |p|
     gloss = ko ? '' : " (#{p['gloss_en']})"

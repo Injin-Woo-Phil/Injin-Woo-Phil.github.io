@@ -9,7 +9,7 @@ orcid: "https://orcid.org/0009-0009-2118-0016"
 affiliation:
   en: "Department of Philosophy, Sungkyunkwan University, Seoul, South Korea"
   ko: "성균관대학교 철학과, 서울, 대한민국"
-updated: { en: "Last updated: Oct 2026", ko: "최종 수정: 2026년 10월" }
+updated: { en: "Last updated: Dec 2026", ko: "최종 수정: 2026년 12월" }
 
 areas:
   aos:
@@ -24,10 +24,16 @@ education:
     school: { en: "Sungkyunkwan University", ko: "성균관대학교" }
     location: { en: "Seoul, South Korea", ko: "서울, 대한민국" }
     year: "2026 –"
+    advisors:
+      - name: { en: "Seongsoo Park", ko: "박성수" }
+        url: "https://sites.google.com/site/seongsooparkphilosophy/"
+      - name: { en: "Nikolaj Jang Lee Linding Pedersen", ko: "니콜라이 장 리 린딩피더슨" }
+        url: "https://nikolajpedersen.com/"
   - degree: { en: "M.A. in Philosophy", ko: "철학 석사" }
     school: { en: "Sungkyunkwan University", ko: "성균관대학교" }
     location: { en: "Seoul, South Korea", ko: "서울, 대한민국" }
     year: "2026"
+    thesis: true
   - degree: { en: "B.A. in Philosophy", ko: "철학 학사" }
     school: { en: "Sungkyunkwan University", ko: "성균관대학교" }
     location: { en: "Seoul, South Korea", ko: "서울, 대한민국" }
@@ -45,9 +51,9 @@ thesis:
     url: "https://sites.google.com/site/seongsooparkphilosophy/"
   committee:
     - name: { en: "Byeongdeok Lee", ko: "이병덕" }
-      url: "https://professor.skku.edu/researcher/professorList.do?mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA&jojikCode1=3162&categoryId=U"
+      url: "https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+"
     - name: { en: "Jeonggyu Lee", ko: "이정규" }
-      url: "https://jeonggyulee.weebly.com"
+      url: "https://sites.google.com/view/jeonggyu-lee"
 
 publications:
   - date: "2025.04"
