@@ -227,6 +227,19 @@ awards:
     year: "2024"
 
 public_writing:
+  - title: "저절로 부는 바람은 없다: ‘국악의 자생’에 던지는 물음"
+    gloss_en: "No Wind Blows on Its Own: A Question about Gugak’s Self-Sustainability"
+    url: "https://webzine.kotpa.org/vol27_black?pageid=1&mod=document&uid=11679"
+    outlet: { en: "Gongjindan Black", ko: "공진단 블랙" }
+    issue: "28"
+    date: "2026.09"
+  - title: "요람을 떠나 세상으로: 블랙토커가 말하는 국악의 자생"
+    gloss_en: "Leaving the Cradle: Blacktalkers on How Gugak Can Sustain Itself"
+    url: "https://webzine.kotpa.org/vol28_black?uid=11676&mod=document&pageid=1"
+    outlet: { en: "Gongjindan Black", ko: "공진단 블랙" }
+    issue: "28"
+    date: "2026.09"
+    role: { en: "Roundtable participant", ko: "좌담 참여" }
   - title: "모든 결합이 도약인 것은 아니다: 크로스오버라는 이상한 덧셈"
     gloss_en: "Not Every Combination Is a Leap: The Strange Arithmetic of Crossover"
     url: "https://webzine.kotpa.org/vol27_black?uid=9622&mod=document&pageid=1"

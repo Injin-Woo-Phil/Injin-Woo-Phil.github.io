@@ -141,10 +141,14 @@ def build(lang)
     out << sec(s[:public_writing])
     d['public_writing'].each do |w|
       out << head(wl(esc(w['title']), w['url']), esc(w['date']))
-      out << line(esc(w['gloss_en']), '') if lang == 'en' && w['gloss_en']
-      ot = esc(L(w['outlet'], 'ko'))
-      ot = "#{ot} (#{esc(L(w['outlet'], 'en'))})" if lang == 'en'
-      out << sub("#{it(ot)}, #{esc(w['issue'])}", '')
+      outlet = e(w['outlet'], lang)
+      role = w['role'] ? " (#{e(w['role'], lang)})" : ''
+      citation = "#{it(outlet)}, #{esc(w['issue'])}#{role}"
+      if lang == 'en' && w['gloss_en']
+        out << line("#{esc(w['gloss_en'])} \\textemdash{} #{citation}", '')
+      else
+        out << sub(citation, '')
+      end
     end
   end
 

@@ -109,14 +109,16 @@ end
   cv['public_writing'].each do |w|
     gloss = ko ? '' : " (#{w['gloss_en']})"
     outlet = ko ? w['outlet']['ko'] : "#{w['outlet']['ko']} (#{w['outlet']['en']})"
-    resume << "- (#{w['date']}) #{link(w['title'], w['url'])}#{gloss}, *#{outlet}* #{w['issue']}.\n"
+    role = w['role'] ? " · #{t.call(w['role'])}" : ''
+    resume << "- (#{w['date']}) #{link(w['title'], w['url'])}#{gloss}, *#{outlet}* #{w['issue']}#{role}.\n"
   end
   page(root, 'cv', lang, ko ? '이력서' : 'Curriculum Vitae', resume)
 
   blog = "#{ko ? '외부 기고문과 비학술 글입니다. 원문은 링크에서 읽을 수 있습니다.' : 'External contributions and non-academic pieces. Follow the links to read them.'}\n\n"
   writing.sort_by { |w| w['date'].to_s }.reverse_each do |w|
     title = ko ? w['title'] : w['title_en']
-    blog << "- #{link(title, w['url'])} — 공진단 블랙, #{w['issue']}, #{w['date'].to_s[0, 7]}\n"
+    role = w['role'] ? " (#{t.call(w['role'])})" : ''
+    blog << "- #{link(title, w['url'])}#{role} — 공진단 블랙, #{w['issue']}, #{w['date'].to_s[0, 7]}\n"
   end
   roundtable = ko ? '블랙토크: 과연 가능할까? 블랙토커가 말하는 국악 팬덤' : 'Black Talk: Is It Possible? Blacktalkers on Gugak Fandom'
   blog << "- #{link(roundtable, "/#{ko ? 'ko/' : ''}blog/2026-04-black26/")} — 공진단 블랙, vol.26, 2026-04\n"
