@@ -5,6 +5,7 @@ url: /blog/
 
 External contributions and non-academic pieces. Follow the links to read them.
 
+- Living with Harsh Reviews: What If a Performer Wrote Back? — 공진단 블랙, vol.29, 2026-12 · Forthcoming
 - [No Wind Blows on Its Own: A Question about Gugak’s Self-Sustainability](https://webzine.kotpa.org/vol27_black?pageid=1&mod=document&uid=11679) — 공진단 블랙, vol.28, 2026-09
 - [Leaving the Cradle: Blacktalkers on How Gugak Can Sustain Itself](https://webzine.kotpa.org/vol28_black?uid=11676&mod=document&pageid=1) (Roundtable participant) — 공진단 블랙, vol.28, 2026-09
 - [Not Every Combination Is a Leap — The Strange Arithmetic of Crossover](https://webzine.kotpa.org/vol27_black?pageid=1&mod=document&uid=9622) — 공진단 블랙, vol.27, 2026-05

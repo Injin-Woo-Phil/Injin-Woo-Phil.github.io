@@ -227,6 +227,12 @@ awards:
     year: "2024"
 
 public_writing:
+  - title: "혹평과 함께하기: 연주자의 답장을 받는다면"
+    gloss_en: "Living with Harsh Reviews: What If a Performer Wrote Back?"
+    outlet: { en: "Gongjindan Black", ko: "공진단 블랙" }
+    issue: "29"
+    date: "2026.12"
+    status: { en: "Forthcoming", ko: "게재 예정" }
   - title: "저절로 부는 바람은 없다: ‘국악의 자생’에 던지는 물음"
     gloss_en: "No Wind Blows on Its Own: A Question about Gugak’s Self-Sustainability"
     url: "https://webzine.kotpa.org/vol27_black?pageid=1&mod=document&uid=11679"

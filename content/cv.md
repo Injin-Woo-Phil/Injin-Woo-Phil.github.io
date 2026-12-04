@@ -68,6 +68,7 @@ url: /cv/
 
 ## Public Writing
 
+- (2026.12) 혹평과 함께하기: 연주자의 답장을 받는다면 (Living with Harsh Reviews: What If a Performer Wrote Back?), *공진단 블랙 (Gongjindan Black)* 29 · Forthcoming.
 - (2026.09) [저절로 부는 바람은 없다: ‘국악의 자생’에 던지는 물음](https://webzine.kotpa.org/vol27_black?pageid=1&mod=document&uid=11679) (No Wind Blows on Its Own: A Question about Gugak’s Self-Sustainability), *공진단 블랙 (Gongjindan Black)* 28.
 - (2026.09) [요람을 떠나 세상으로: 블랙토커가 말하는 국악의 자생](https://webzine.kotpa.org/vol28_black?uid=11676&mod=document&pageid=1) (Leaving the Cradle: Blacktalkers on How Gugak Can Sustain Itself), *공진단 블랙 (Gongjindan Black)* 28 · Roundtable participant.
 - (2026.05) [모든 결합이 도약인 것은 아니다: 크로스오버라는 이상한 덧셈](https://webzine.kotpa.org/vol27_black?uid=9622&mod=document&pageid=1) (Not Every Combination Is a Leap: The Strange Arithmetic of Crossover), *공진단 블랙 (Gongjindan Black)* 27.

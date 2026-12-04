@@ -143,7 +143,8 @@ def build(lang)
       out << head(wl(esc(w['title']), w['url']), esc(w['date']))
       outlet = e(w['outlet'], lang)
       role = w['role'] ? " (#{e(w['role'], lang)})" : ''
-      citation = "#{it(outlet)}, #{esc(w['issue'])}#{role}"
+      status = w['status'] ? " (#{e(w['status'], lang)})" : ''
+      citation = "#{it(outlet)}, #{esc(w['issue'])}#{role}#{status}"
       if lang == 'en' && w['gloss_en']
         out << line("#{esc(w['gloss_en'])} \\textemdash{} #{citation}", '')
       else

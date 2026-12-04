@@ -111,7 +111,8 @@ end
     gloss = ko ? '' : " (#{w['gloss_en']})"
     outlet = ko ? w['outlet']['ko'] : "#{w['outlet']['ko']} (#{w['outlet']['en']})"
     role = w['role'] ? " · #{t.call(w['role'])}" : ''
-    resume << "- (#{w['date']}) #{link(w['title'], w['url'])}#{gloss}, *#{outlet}* #{w['issue']}#{role}.\n"
+    status = w['status'] ? " · #{t.call(w['status'])}" : ''
+    resume << "- (#{w['date']}) #{link(w['title'], w['url'])}#{gloss}, *#{outlet}* #{w['issue']}#{role}#{status}.\n"
   end
   page(root, 'cv', lang, ko ? '이력서' : 'Curriculum Vitae', resume)
 
@@ -119,7 +120,8 @@ end
   writing.sort_by { |w| w['date'].to_s }.reverse_each do |w|
     title = ko ? w['title'] : w['title_en']
     role = w['role'] ? " (#{t.call(w['role'])})" : ''
-    blog << "- #{link(title, w['url'])}#{role} — 공진단 블랙, #{w['issue']}, #{w['date'].to_s[0, 7]}\n"
+    status = w['status'] ? " · #{t.call(w['status'])}" : ''
+    blog << "- #{link(title, w['url'])}#{role} — 공진단 블랙, #{w['issue']}, #{w['date'].to_s[0, 7]}#{status}\n"
   end
   roundtable = ko ? '블랙토크: 과연 가능할까? 블랙토커가 말하는 국악 팬덤' : 'Black Talk: Is It Possible? Blacktalkers on Gugak Fandom'
   blog << "- #{link(roundtable, "/#{ko ? 'ko/' : ''}blog/2026-04-black26/")} — 공진단 블랙, vol.26, 2026-04\n"
