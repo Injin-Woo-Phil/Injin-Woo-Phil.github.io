@@ -76,7 +76,7 @@ wip:
 # Each venue carries `ymd` (YYYYMMDD as an integer; day 01 when unknown).
 # The presentation page splits Upcoming / Talks by comparing it with the
 # build date, so the split is only as fresh as the last GitHub Pages build.
-# `links` (handout, slides, abstract) show on the presentation page only.
+# Additional links show on the presentation page only.
 presentations:
   - title: { en: "All you zombies: Knowing Other Minds in an Age of Generative AI", ko: "All you zombies: Knowing Other Minds in an Age of Generative AI" }
     venues:
@@ -85,8 +85,6 @@ presentations:
         date: { en: "Dec 2026", ko: "2026년 12월" }
         ymd: 20261231 # Day unknown; keep upcoming through December.
   - title: { en: "Simonelli on Assertibility of pure LLMs", ko: "Simonelli on Assertibility of pure LLMs" }
-    links:
-      - { label: { en: "Slides (English)", ko: "슬라이드 (영어)" }, url: "/assets/slides-simonelli-2026-en.pdf" }
     venues:
       - place: { en: "2nd Philosophical Interchange between Sungkyunkwan and Nagoya University, Nagoya University", ko: "제2회 성균관대-나고야대 철학 교류회, 나고야대학교" }
         url: "https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-2-0-between-sungkyunkwan-and-nagoya-university?authuser=0"
@@ -107,8 +105,6 @@ presentations:
         date: { en: "July 2026", ko: "2026년 7월" }
         ymd: 20260701
   - title: { en: "When the State Matches: State-Run Dating Apps and Infrastructural Violence", ko: "When the State Matches: State-Run Dating Apps and Infrastructural Violence" }
-    links:
-      - { label: { en: "Slides", ko: "슬라이드" }, url: "/assets/slides-dating-apps-2026.pdf" }
     venues:
       - place: { en: "Global Mobility Humanities Conference, Konkuk University", ko: "글로벌 모빌리티인문학 컨퍼런스, 건국대학교" }
         country: { en: "South Korea", ko: "대한민국" }
@@ -116,8 +112,6 @@ presentations:
         date: { en: "Oct 2026", ko: "2026년 10월" }
         ymd: 20261029
   - title: { en: "On the Reference of Social Groups under Reductive Materialism", ko: "환원적 물질주의 하에서 사회적 집단의 지시체에 관하여" }
-    links:
-      - { label: { en: "Slides", ko: "슬라이드" }, url: "/assets/slides-social-groups-2026.pdf" }
     venues:
       - place: { en: "25th Colloquium of the Institute for Philosophy and Liberal Arts Education, Sungkyunkwan University", ko: "“철학과인문교육” 연구소 제25회 논문발표회, 성균관대학교" }
         country: { en: "South Korea", ko: "대한민국" }
@@ -129,8 +123,6 @@ presentations:
         date: { en: "Nov 2025", ko: "2025년 11월" }
         ymd: 20251101
   - title: { en: "Augmented Intellect: AI as Extended Cognition in Scientific Understanding", ko: "Augmented Intellect: AI as Extended Cognition in Scientific Understanding" }
-    links:
-      - { label: { en: "Abstract", ko: "초록" }, url: "https://drive.google.com/file/d/1Vru5FGh3DHx4KqBMCOX6K1_e1LhPamBz/view?usp=sharing" }
     venues:
       - place: { en: "2025 Global Mobility Humanities Conference, Konkuk University", ko: "2025 글로벌 모빌리티인문학 컨퍼런스, 건국대학교" }
         country: { en: "South Korea", ko: "대한민국" }
@@ -143,8 +135,6 @@ presentations:
         date: { en: "Feb 2025", ko: "2025년 2월" }
         ymd: 20250201
   - title: { en: "Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK View of Scientific Understanding", ko: "Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK view of Scientific Understanding" }
-    links:
-      - { label: { en: "Abstract", ko: "초록" }, url: "https://drive.google.com/file/d/1iG0_6UtSLpMvS_fOW4S5rD6et64_VZ8f/view?usp=sharing" }
     venues:
       - place: { en: "KSPS 2025 Annual Conference, Seoul National University", ko: "2025 한국과학철학회 정기학술대회, 서울대학교" }
         country: { en: "South Korea", ko: "대한민국" }

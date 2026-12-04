@@ -12,7 +12,8 @@ You can contact me at jaegoi@skku.edu
 
 # Interests
 
-Social Ontology, Social Philosophy of Language, Scientific Understanding, Pyrrhonism, Silhak.
+- **Areas of Specialisation** — Philosophy of Language, Philosophy of AI
+- **Areas of Competence** — Social Ontology, Scientific Understanding, History of Philosophy in Korea
 
 
 ## Education

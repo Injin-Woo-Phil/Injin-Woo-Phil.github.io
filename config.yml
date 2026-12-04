@@ -21,7 +21,7 @@ languages:
         enabled: true
         title: 우인진
         subtitle: >-
-          성균관대학교에서 철학과 한문학(고전 한문학)으로 학사 학위를 받고, 역시 성균관대학교에서 철학으로 석사 학위를 받았습니다. 인식론과 언어철학, 특히 이해의 인식론과 의미론적 추론주의에 가장 관심이 많습니다. 이 주제들을 AI에 적용하려고 노력중입니다. 철학사에서는 회의주의와 신유학에도 관심이 있습니다. 철학 이외에는 18세기 한국 문학과 송대 문학을 읽고 암송하는 것을 좋아합니다. 현대 재즈, 80년대 헤비메탈, 국악을 즐겨 듣습니다. 시간이 남으면 기타나 피리(국악기)를 연주합니다.
+          성균관대학교 철학과 박사과정에 재학 중입니다. 같은 대학에서 철학과 한문학으로 학사 학위를, 철학으로 석사 학위를 받았습니다. 언어철학과 인공지능철학을 연구하며, 특히 이해의 인식론과 의미론적 추론주의에 관심이 많습니다. 철학사에서는 회의주의와 신유학에도 관심이 있습니다. 철학 이외에는 18세기 한국 문학과 송대 문학을 읽고 암송하는 것을 좋아합니다. 현대 재즈, 80년대 헤비메탈, 국악을 즐겨 듣습니다. 시간이 남으면 기타나 피리(국악기)를 연주합니다.
         imageUrl: /portrait.jpg
         imageWidth: 160
         imageHeight: 160
@@ -56,7 +56,7 @@ params:
     enabled: true
     title: Injin Woo
     subtitle: >-
-      I received a B.A. in Philosophy and Korean Literature in Classical Chinese, and an M.A. in Philosophy, both from Sungkyunkwan University. I’m most interested in epistemology and the philosophy of language — especially the epistemology of understanding and semantic inferentialism — and I try to apply these to AI. In the history of philosophy I’m also drawn to Skepticism and Neo-Confucianism. Outside philosophy, I enjoy reading and memorizing 18th-century Korean literature and Song dynasty literature. I love listening to contemporary jazz, 80s heavy metal, and Korean traditional music. I play Guitar/Piri (a Korean traditional instrument) if there is time left.
+      I am a Ph.D. student in philosophy at Sungkyunkwan University, where I earned bachelor’s degrees in philosophy and Korean literature in Classical Chinese and an M.A. in philosophy. I work on the philosophy of language and the philosophy of AI, with particular interests in the epistemology of understanding and semantic inferentialism. In the history of philosophy I’m also drawn to Skepticism and Neo-Confucianism. Outside philosophy, I enjoy reading and memorizing 18th-century Korean literature and Song dynasty literature. I love listening to contemporary jazz, 80s heavy metal, and Korean traditional music. I play Guitar/Piri (a Korean traditional instrument) if there is time left.
     imageUrl: /portrait.jpg
     imageWidth: 160
     imageHeight: 160

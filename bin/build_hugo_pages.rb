@@ -57,8 +57,6 @@ end
   end
   talks << "## #{ko ? '코멘트' : 'Comments'}\n\n"
   cv['comments'].each { |c| talks << "- #{t.call(c['topic'])} — #{t.call(c['place'])}, #{t.call(c['date'])}\n" }
-  talks << "\n#{ko ? '수업 발표 · 『무정』의 영채 목소리 (2026)' : "Course presentation · Youngchae's Voice in *Mujeong* (2026)"} · [#{ko ? '슬라이드 PDF' : 'Slides PDF'}](/assets/slides-youngchae-voice-2026.pdf)\n"
-  talks << "\n#{ko ? 'DH 기말 발표 · 영채는 왜 이야기를 멈추는가? (2026)' : 'DH Final Presentation · Why Does Youngchae Stop Telling Her Story? (2026)'} · [#{ko ? '슬라이드 PPTX' : 'Slides PPTX'}](/assets/slides-youngchae-dh-final-2026.pptx)\n"
   page(root, 'presentation', lang, ko ? '발표' : 'Talks', talks)
 
   resume = "[#{ko ? 'PDF 다운로드' : 'Download PDF'}](/assets/cv#{ko ? '-ko' : ''}.pdf)\n\n*#{t.call(cv['updated'])}*\n\n"
