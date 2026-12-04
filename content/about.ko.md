@@ -19,7 +19,7 @@ url: /ko/about/
 ## 학력
 
 - 철학 박사과정, 성균관대학교, 2026 –
-  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/), [니콜라이 장 리 린딩피더슨](https://nikolajpedersen.com/)
+  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/), [니콜라이 장 리 린딩 피더슨](https://nikolajpedersen.com/)
 - 철학 석사, 성균관대학교, 2026
   - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/)
   - 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [이정규](https://sites.google.com/view/jeonggyu-lee)

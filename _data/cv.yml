@@ -27,7 +27,7 @@ education:
     advisors:
       - name: { en: "Seongsoo Park", ko: "박성수" }
         url: "https://sites.google.com/site/seongsooparkphilosophy/"
-      - name: { en: "Nikolaj Jang Lee Linding Pedersen", ko: "니콜라이 장 리 린딩피더슨" }
+      - name: { en: "Nikolaj Jang Lee Linding Pedersen", ko: "니콜라이 장 리 린딩 피더슨" }
         url: "https://nikolajpedersen.com/"
   - degree: { en: "M.A. in Philosophy", ko: "철학 석사" }
     school: { en: "Sungkyunkwan University", ko: "성균관대학교" }
@@ -214,7 +214,7 @@ awards:
   - title: { en: "TA Scholarship", ko: "TA 장학금" }
     year: { en: "2024–present", ko: "2024–현재" }
   - title: { en: "Simsan Scholarship", ko: "심산 장학금" }
-    year: "2024"
+    year: "2024, 2026"
 
 public_writing:
   - title: "혹평과 함께하기: 연주자의 답장을 받는다면"

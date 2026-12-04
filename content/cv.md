@@ -64,7 +64,7 @@ url: /cv/
 - International Conference Travel Grant, Sungkyunkwan University.
   - *Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK view of Scientific Understanding*, APPSA-LMPST 2025. Taipei, Taiwan.
 - 2024–present: TA Scholarship.
-- 2024: Simsan Scholarship.
+- 2024, 2026: Simsan Scholarship.
 
 ## Public Writing
 

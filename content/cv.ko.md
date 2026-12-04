@@ -15,7 +15,7 @@ url: /ko/cv/
 ## 학력
 
 - 철학 박사과정, 성균관대학교, 2026 –
-  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/), [니콜라이 장 리 린딩피더슨](https://nikolajpedersen.com/)
+  - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/), [니콜라이 장 리 린딩 피더슨](https://nikolajpedersen.com/)
 - 철학 석사, 성균관대학교, 2026
   - 지도교수: [박성수](https://sites.google.com/site/seongsooparkphilosophy/)
   - 심사위원: [이병덕](https://professor.skku.edu/researcher/professorList.do?categoryId=G&jojikCode1=3162&mode=view&perId=LZStrOwEwbAQg7gCgggBhAJQBoFcBMAbARgRgEsAzAZzgBU4BeaoA+), [이정규](https://sites.google.com/view/jeonggyu-lee)
@@ -64,7 +64,7 @@ url: /ko/cv/
 - 국제 학술대회 출장 지원금, 성균관대학교.
   - *Frenemies in the Same Boat: A Critical Assessment of Explanatory Voluntarism and Its Implications for the DRK view of Scientific Understanding*, APPSA-LMPST 2025. 타이베이, 대만.
 - 2024–현재: TA 장학금.
-- 2024: 심산 장학금.
+- 2024, 2026: 심산 장학금.
 
 ## 기고
 
