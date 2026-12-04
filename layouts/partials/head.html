@@ -148,6 +148,10 @@
 {{- partial "templates/twitter_cards.html" . }}
 {{- partial "templates/schema_json.html" . }}
 
+{{- if hugo.IsProduction }}
+<script data-goatcounter="https://injinwoo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+{{- end }}
+
 {{ if and (hugo.IsProduction) (.Site.Params.googleAnalyticsID) }}
 {{- partial "analytics.html" . }}
 {{ end }}
