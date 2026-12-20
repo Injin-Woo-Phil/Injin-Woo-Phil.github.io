@@ -7,7 +7,8 @@ url: /presentation/
 
 ### All you zombies: Knowing Other Minds in an Age of Generative AI
 
-- Peking University, China, Dec 2026
+- SKKU-PKU Philosophy Workshop, Peking University, China, 20 Dec 2026
+  - [Slides (PDF)](/slides/AYZ_Beamer.pdf)
 
 ## Past Talks
 
