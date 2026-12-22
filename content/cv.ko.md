@@ -32,7 +32,7 @@ url: /ko/cv/
 
 ## 발표
 
-- *All you zombies: Knowing Other Minds in an Age of Generative AI* — 북경대학교, 중국, 2026년 12월.
+- *All you zombies: Knowing Other Minds in an Age of Generative AI* — [SKKU-PKU Philosophy Workshop, 북경대학교](https://ifp.pku.edu.cn/News/Updates/54f8a009538d4b80ac72f4d01bd93770.htm), 중국, 2026년 12월 20일.
 - *Simonelli on Assertibility of pure LLMs* — [제2회 성균관대-나고야대 철학 교류회, 나고야대학교](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-2-0-between-sungkyunkwan-and-nagoya-university?authuser=0), 일본, 2026년 10월 25일; Writing Sample Workshop, 연세대학교, 대한민국, 2026년 8월; [2026년 과학철학회 정기 학술대회, 국립과천과학관](https://philsci.or.kr/2026conference/), 대한민국, 2026년 7월; 수선철학회 Reboot, 성균관대학교, 대한민국, 2026년 7월.
 - *When the State Matches: State-Run Dating Apps and Infrastructural Violence* — [글로벌 모빌리티인문학 컨퍼런스, 건국대학교](https://www.mobilityhumanities.net), 대한민국, 2026년 10월.
 - *환원적 물질주의 하에서 사회적 집단의 지시체에 관하여* — “철학과인문교육” 연구소 제25회 논문발표회, 성균관대학교, 대한민국, 2026년 8월; [성균관대-나고야대 철학교류회, 나고야대학교](https://sites.google.com/site/masashikasaki2/イベント/philosophical-interchange-between-sungkyunkwan-and-nagoya-university?authuser=0), 일본, 2025년 11월.

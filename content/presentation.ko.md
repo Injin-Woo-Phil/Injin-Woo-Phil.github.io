@@ -5,12 +5,12 @@ url: /ko/presentation/
 
 ## 다가오는 일정
 
+## 지난 발표
+
 ### All you zombies: Knowing Other Minds in an Age of Generative AI
 
-- SKKU-PKU Philosophy Workshop, 북경대학교, 중국, 2026년 12월 20일
+- [SKKU-PKU Philosophy Workshop, 북경대학교](https://ifp.pku.edu.cn/News/Updates/54f8a009538d4b80ac72f4d01bd93770.htm), 중국, 2026년 12월 20일
   - [발표 슬라이드 (PDF)](/slides/All-You-Zombies-SKKU-PKU-38p.pdf)
-
-## 지난 발표
 
 ### Simonelli on Assertibility of pure LLMs
 

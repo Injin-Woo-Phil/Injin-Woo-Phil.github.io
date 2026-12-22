@@ -81,6 +81,7 @@ presentations:
   - title: { en: "All you zombies: Knowing Other Minds in an Age of Generative AI", ko: "All you zombies: Knowing Other Minds in an Age of Generative AI" }
     venues:
       - place: { en: "SKKU-PKU Philosophy Workshop, Peking University", ko: "SKKU-PKU Philosophy Workshop, 북경대학교" }
+        url: "https://ifp.pku.edu.cn/News/Updates/54f8a009538d4b80ac72f4d01bd93770.htm"
         country: { en: "China", ko: "중국" }
         date: { en: "20 Dec 2026", ko: "2026년 12월 20일" }
         ymd: 20261220

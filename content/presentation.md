@@ -5,12 +5,12 @@ url: /presentation/
 
 ## Upcoming
 
+## Past Talks
+
 ### All you zombies: Knowing Other Minds in an Age of Generative AI
 
-- SKKU-PKU Philosophy Workshop, Peking University, China, 20 Dec 2026
+- [SKKU-PKU Philosophy Workshop, Peking University](https://ifp.pku.edu.cn/News/Updates/54f8a009538d4b80ac72f4d01bd93770.htm), China, 20 Dec 2026
   - [Slides (PDF)](/slides/All-You-Zombies-SKKU-PKU-38p.pdf)
-
-## Past Talks
 
 ### Simonelli on Assertibility of pure LLMs
 
